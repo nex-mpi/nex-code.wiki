@@ -1,6 +1,6 @@
 On this page, we will explain how plane placement works in NeX-MPI. You can understand more clearly how to create the dataset to run with NeX.
 
-Assume that, you want to create nex-mpi of the real 3d object. We will use [NeRF's lego](https://github.com/bmild/nerf) by [Heinzelnisse](https://www.blendswap.com/blend/11490) as example. 
+Assume that, you want to create nex-mpi of the real 3d object. We will use [NeRF's lego](https://github.com/bmild/nerf) by [Heinzelnisse](https://www.blendswap.com/blend/11490) as an example. 
 
 You have to take multiple pictures of an object. Here show the position of 3 cameras.
 
