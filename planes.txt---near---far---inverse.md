@@ -18,9 +18,9 @@ In NeRF, they set variable of Lego `near = 2.0`, `far = 6.0` In the photo shown 
 
 ![](https://i.imgur.com/0njUxwt.jpg)
 
-# Inverse depth
+# Plane placement
 
-To store objects that lie faraway in the scene, we will place the plane at inverse depth. so, you have to provide `1` or `0` in planes.txt
+We have 2 strategy to place the plane. So, we need to provide `0` or `1` in planes.txt right after you provide `near` and `far`
 
 ### Normal depth (0)
 
@@ -30,7 +30,7 @@ If you are capturing an object that closes to the camera, such as this Lego. You
 
 ### Inverse depth (1)
 
-In case that you have the sky shown in the scene. You need the plane to handle the sky. So, you need to have dense planes around the object and planes that place faraway to handle the background. 
+To store objects that lie far away in the scene such as the sky, you need the plane to handle the sky. So, you need to have dense planes around the object and planes that place faraway to handle the background. 
 
 ![](https://i.imgur.com/LyxGjkM.jpg)
 
