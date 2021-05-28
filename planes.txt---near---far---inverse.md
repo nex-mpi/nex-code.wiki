@@ -6,7 +6,7 @@ You have to take multiple pictures of an object. Here show the position of 3 cam
 
 ![](https://i.imgur.com/yga689t.jpg)
 
-Then, NeX-MPI needs to select 1 camera to be a "Reference camera" The plane will forward-facing to this camera. NeX-MPI will automatically select the most centered camera. However, you can pick your own reference camera by providing the argument `-ref_img`
+Then, NeX-MPI needs to select 1 camera to be a "Reference camera". The set of planes will forward-facing to this camera. NeX-MPI will automatically select the most centered camera. However, you can pick your own reference camera by providing the argument `-ref_img`
 
 In this case, we will pick the camera that highlight in yellow to be the reference camera. 
 
